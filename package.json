@@ -1,0 +1,6 @@
+{
+	"name": "macro-issue-v2-addon",
+	"devDependencies": {
+		"ember-basic-dropdown": "git+https://github.com/cibernox/ember-basic-dropdown#fa40bd9104b4cdbc5758415d391b7f346310b336"
+	}
+}
